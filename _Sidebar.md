@@ -1,2 +1,2 @@
-**# AWS Cloud Practitioner**
+# **AWS Cloud Practitioner**
 # **AWS Solutions Architect**
