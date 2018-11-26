@@ -19,4 +19,4 @@ It is an endpoint for AWS which is used for caching content. Typically, it consi
    all around the world.
 5. Az is 1 or more discrete Datacenters.
 
-![Regions, Edge locations and AZs](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjdv_rpgvPeAhXIyVMKHbKBCMQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.storyblok.com%2Fdocs%2Fcontent-and-asset-cdn&psig=AOvVaw1xtILF_ZXogDJQO9XIT-eU&ust=1543354688888383)
+[Image-Regions, AZs and Edge locations](https://img.storyblok.com/V-_igrwFyMWUD73jsarEgw8WldY=/840x0/filters:filters:format(jpeg)/f/39898/1501x851/e696b5198f/aws-cloudfront-storyblok-image-map.png)
