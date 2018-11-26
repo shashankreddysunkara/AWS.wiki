@@ -1,0 +1,1 @@
+Use sidebar situated to the right to go through topics
