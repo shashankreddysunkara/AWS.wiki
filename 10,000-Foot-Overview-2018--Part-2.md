@@ -33,3 +33,29 @@ Following services come under compute.
 2. **DynamoDB:** _It is a non-relational database.
 3. **Elasticache:** _It is a way of caching basically query things from your database server. EX: Instead of pulling data from database server, you can cache those data into elasticache. So that elasticache would free up your database service to do other queries._
 4. **Red Shift:** _It is for Data Warehousing/BI, where to perform complex queries_
+
+# **Migration**
+***
+1. **AWS Migration Hub:**
+2. **Application Discovery Service:**
+3. **Database Migration Service:**
+4. **Server Migration Service:**
+5. **Snowball:**
+
+# **Networking & Content Delivery**
+***
+1. **VPC:**
+2. **CloudFront:**
+3. **Route53:**
+4. **API Gateway:**
+5. **Direct Connect:**
+
+# **Developer Tools**
+***
+1. **CodeStar:**
+2. **CodeCommit:**
+3. **CodeBuild:**
+4. **CodeDeploy:**
+5. **CodePipeline:**
+6. **X-Ray:**
+7. **Cloud9:**
